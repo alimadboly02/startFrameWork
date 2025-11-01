@@ -1,0 +1,22 @@
+:root{
+  --main-color: #2C3E50;
+  --active-color: #1ABC9C;
+}
+
+.main-color{
+  background-color: var(--main-color);
+}
+.active-color{
+  background-color: var(--active-color);
+}
+.navbar-nav .nav-link.active, .navbar-nav .nav-link.show {
+    color: #fff;
+    background-color: var(--active-color);
+    border-radius: 10px;
+}
+.line{
+    width: 80px;
+    height: 4px;
+    background-color: var(--main-color);
+    
+}
